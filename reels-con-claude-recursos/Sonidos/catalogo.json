@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "efectos": [
+    {
+      "id": "uiclick",
+      "titulo": "Click",
+      "archivo": "uiclick.wav",
+      "usar_en": "Interacción de interfaz, clic o selección",
+      "volumen_db": -9,
+      "duracion": 0.17,
+      "sha256": "a57d2c86bea1d56a24a1672a77ed77218c8ff3a553e80cbc1e856367836f0f59"
+    },
+    {
+      "id": "provocativo",
+      "titulo": "Provocativo",
+      "archivo": "provocativo.wav",
+      "usar_en": "Gancho provocador, advertencia o giro de idea",
+      "volumen_db": -12,
+      "duracion": 0.776,
+      "sha256": "fdafa8f2d1ff265af06bab44c36b7fe7fc184d3ad017149277cd93d96e3ad84e"
+    },
+    {
+      "id": "photoshoot",
+      "titulo": "Photoshoot",
+      "archivo": "photoshoot.wav",
+      "usar_en": "Entrada de fotografía, captura o collage",
+      "volumen_db": -10,
+      "duracion": 0.34,
+      "sha256": "42ba1a4a7ade008945d5799054faea8034fd2e104316a44eb4dfb3a7465a98b8"
+    },
+    {
+      "id": "impact",
+      "titulo": "Impact swoosh",
+      "archivo": "impact.wav",
+      "usar_en": "Énfasis puntual, revelación o gancho",
+      "volumen_db": -10,
+      "duracion": 1.125,
+      "sha256": "283e328655dfc93dd3f813f81524ded37b04a5aeb9dcc18746605798561a1c9d"
+    },
+    {
+      "id": "pop",
+      "titulo": "Pop",
+      "archivo": "pop.wav",
+      "usar_en": "Entrada de sticker, título breve o número",
+      "volumen_db": -6,
+      "duracion": 0.108,
+      "sha256": "a155806b744ae5846f8f224ea5bfd49433672aa4bf45bf21d879e8088a5028f6"
+    },
+    {
+      "id": "chasquido",
+      "titulo": "Chasquido",
+      "archivo": "chasquido.wav",
+      "usar_en": "Cambio puntual o gesto sincronizado",
+      "volumen_db": -9,
+      "duracion": 1.037,
+      "sha256": "1054aef39886d527b84422dbc9e1b88b15037e0ca708436df2985571b40ed052"
+    },
+    {
+      "id": "whoosh",
+      "titulo": "Swoosh",
+      "archivo": "whoosh.wav",
+      "usar_en": "Transición o cambio de escena",
+      "volumen_db": -8,
+      "duracion": 1.134,
+      "sha256": "85969ee2da4d44b0f9307bc7094e40fb86ad2abcfba71ec36d4209c08e5c66a4"
+    },
+    {
+      "id": "flash-camera",
+      "titulo": "Flash camera",
+      "archivo": "flash-camera.wav",
+      "usar_en": "Flash, aparición de fotografía o transición fotográfica",
+      "volumen_db": -10,
+      "duracion": 1.357,
+      "sha256": "3a05ed4d02788d6ce86fecdaf3c460cc31f833a433312e899ef32308ab100d81"
+    }
+  ]
+}
