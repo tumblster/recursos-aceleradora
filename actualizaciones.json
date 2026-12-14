@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "fecha": "2026-12-14",
   "novedades": [
-    "Comprobación automática de versiones antes de editar; actualizaciones privadas con consentimiento y respaldo.",
-    "Conserva los nueve estilos, filtro de color corregido y auditoría adaptativa de cortes."
+    "Memoria de feedback automática por proyecto, con reglas accionables, historial y verificación antes y después del render.",
+    "Conserva la comprobación de actualizaciones, los nueve estilos, el filtro corregido y la auditoría adaptativa de cortes."
   ],
   "paquete": {
-    "archivo": "Kit-Edita-con-Claude-Aceleradora-v1.0.0.zip",
-    "tag": "v1.0.0",
-    "sha256": "4b9b38f6df16231d10d598450b3e86a0e581eab35537bb3e9cb165ca5548c1fe"
+    "archivo": "Kit-Edita-con-Claude-Aceleradora-v1.0.1.zip",
+    "tag": "v1.0.1",
+    "sha256": "5643d8d8491dd158d89df8d089a00bf5a3beab3ac62e689d8f14e827b246c9ff"
   }
 }
