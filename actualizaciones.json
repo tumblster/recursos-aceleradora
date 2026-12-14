@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "fecha": "2026-12-14",
+  "novedades": [
+    "Comprobación automática de versiones antes de editar; actualizaciones privadas con consentimiento y respaldo.",
+    "Conserva los nueve estilos, filtro de color corregido y auditoría adaptativa de cortes."
+  ],
+  "paquete": {
+    "archivo": "Kit-Edita-con-Claude-Aceleradora-v1.0.0.zip",
+    "tag": "v1.0.0",
+    "sha256": "4b9b38f6df16231d10d598450b3e86a0e581eab35537bb3e9cb165ca5548c1fe"
+  }
+}
