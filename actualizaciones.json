@@ -1,14 +1,16 @@
 {
   "schema": 1,
-  "version": "1.0.1",
-  "fecha": "2026-12-14",
+  "version": "1.0.2",
+  "fecha": "2026-12-15",
   "novedades": [
-    "Memoria de feedback automática por proyecto, con reglas accionables, historial y verificación antes y después del render.",
-    "Conserva la comprobación de actualizaciones, los nueve estilos, el filtro corregido y la auditoría adaptativa de cortes."
+    "Dirección artística basada en referencias vigentes, títulos coherentes y composición con varias fuentes.",
+    "Revisión del hook antes del render completo y conservación de correcciones en Feedback.md con lectura desde CLAUDE.md.",
+    "Inserciones PNG por indicación del usuario, vinculadas a minuto, frase o gesto y sincronizadas con los cortes.",
+    "Conserva actualizaciones, nueve estilos, ocho efectos, corrección de color y auditoría adaptativa de cortes."
   ],
   "paquete": {
-    "archivo": "Kit-Edita-con-Claude-Aceleradora-v1.0.1.zip",
-    "tag": "v1.0.1",
-    "sha256": "5643d8d8491dd158d89df8d089a00bf5a3beab3ac62e689d8f14e827b246c9ff"
+    "archivo": "Kit-Edita-con-Claude-Aceleradora-v1.0.2.zip",
+    "tag": "v1.0.2",
+    "sha256": "e7c12bf1958fe48d142c09128797ad81dd1ffaaf3ea19792159c718ecfccf580"
   }
 }
