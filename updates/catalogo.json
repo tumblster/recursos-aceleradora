@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "updates": [
+    {
+      "version": "1.1.0",
+      "base": "1.0.2",
+      "publicado": "2026-12-21",
+      "novedades": [
+        "B-rolls de stock: clips a pantalla completa que muestran la acción que narras, uno por acción.",
+        "Propuesta en una página para aprobar toda la ronda antes de descargar nada.",
+        "Biblioteca propia de b-rolls: cada clip aprobado se reutiliza en otros reels sin volver a buscarlo.",
+        "Búsqueda en Pexels (navegador de Claude) con Pixabay de respaldo.",
+        "Actualizador nuevo: los próximos updates se instalan desde el repo de Aceleradora, con tu permiso."
+      ],
+      "manifiesto_sha256": "0282b6a0d984568bd20c6a9f9d9946130c87a091ff2ef183759972f8d0cf65da"
+    }
+  ]
+}
